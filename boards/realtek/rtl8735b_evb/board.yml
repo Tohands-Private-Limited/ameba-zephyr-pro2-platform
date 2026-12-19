@@ -1,5 +1,6 @@
 board:
   name: rtl8735b_evb
+  full_name: RTL8735B Evaluation Board
   vendor: realtek
   socs:
     - name: amebapro2

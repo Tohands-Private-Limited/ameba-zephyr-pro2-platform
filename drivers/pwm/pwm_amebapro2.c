@@ -9,7 +9,6 @@
 /* Include <soc.h> before <ameba_soc.h> to avoid redefining unlikely() macro */
 #include <soc.h>
 #include <zephyr/drivers/pwm.h>
-#include <zephyr/drivers/pwm/pwm_ameba.h>
 #include <zephyr/drivers/pinctrl.h>
 #include <zephyr/drivers/clock_control.h>
 #include <zephyr/kernel.h>

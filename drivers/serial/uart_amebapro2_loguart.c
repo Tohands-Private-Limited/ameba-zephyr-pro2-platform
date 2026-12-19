@@ -196,9 +196,9 @@ static int loguart_ameba_irq_is_pending(const struct device *dev)
 	return (log_uart.base_addr->iir_b.int_pend == 0);
 }
 
-static int loguart_ameba_irq_update(const struct device *dev)
+static void loguart_ameba_irq_update(const struct device *dev)
 {
-	return 1;
+	ARG_UNUSED(dev);
 }
 
 static void loguart_ameba_irq_callback_set(const struct device *dev,

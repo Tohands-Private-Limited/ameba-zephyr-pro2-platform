@@ -45,7 +45,7 @@ CONFIG_PWM=y
 # CONFIG_CRYPTO=y
 
 CONFIG_REALTEK_AMEBA_HAL_LIB=y
-CONFIG_NEWLIB_LIBC=y
+# Zephyr SDK >= 1.0 ships picolibc only (no newlib); picolibc is the default libc.
 
 CONFIG_NETWORKING=y
 CONFIG_NET_IPV4=y
