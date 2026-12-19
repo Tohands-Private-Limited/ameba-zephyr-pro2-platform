@@ -12,7 +12,7 @@
 
 #include <zephyr/kernel.h>
 #include <zephyr/drivers/video.h>
-#include <zephyr/drivers/video-controls.h>
+#include <zephyr/video/controls.h>
 #include <zephyr/logging/log.h>
 #include <video_api.h>
 #include <zephyr/dt-bindings/video/amebapro2_video.h>
@@ -24,8 +24,7 @@ BUILD_ASSERT(AMEBAPRO2_VIDEO_TYPE_JPEG == VIDEO_JPEG, "JPEG type mismatch");
 BUILD_ASSERT(AMEBAPRO2_VIDEO_TYPE_NV12 == VIDEO_NV12, "NV12 type mismatch");
 BUILD_ASSERT(AMEBAPRO2_VIDEO_TYPE_RGB  == VIDEO_RGB,  "RGB type mismatch");
 
-#include "video_ctrls.h"
-#include "video_device.h"
+#include "video_common.h"
 
 LOG_MODULE_REGISTER(video_amebapro2, CONFIG_VIDEO_LOG_LEVEL);
 

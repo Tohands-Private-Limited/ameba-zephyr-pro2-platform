@@ -12,4 +12,16 @@ config SYS_CLOCK_HW_CYCLES_PER_SEC
 config CACHE_MANAGEMENT
 	default y
 
+# Zephyr's FatFs glue only lists generic disk compatibles in FF_VOLUME_STRS, so register
+# the AmebaPro2 SD disk ("SD", see the sdmmc node's disk-name) as a custom mount point.
+if FAT_FILESYSTEM_ELM && DT_HAS_REALTEK_AMEBAPRO2_SDMMC_ENABLED
+
+config FS_FATFS_CUSTOM_MOUNT_POINT_COUNT
+	default 1
+
+config FS_FATFS_CUSTOM_MOUNT_POINTS
+	default "SD"
+
+endif
+
 endif #SOC_AMEBAPRO2

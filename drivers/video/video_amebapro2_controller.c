@@ -12,7 +12,7 @@
 
 #include <zephyr/kernel.h>
 #include <zephyr/drivers/video.h>
-#include <zephyr/drivers/video-controls.h>
+#include <zephyr/video/controls.h>
 #include <zephyr/logging/log.h>
 #include <video_api.h>
 LOG_MODULE_REGISTER(video_amebapro2_controller, CONFIG_VIDEO_LOG_LEVEL);

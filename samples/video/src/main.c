@@ -18,7 +18,7 @@
 #include <zephyr/logging/log.h>
 #include <zephyr/shell/shell.h>
 #include <strings.h>
-#include <zephyr/drivers/video-controls.h>
+#include <zephyr/video/controls.h>
 
 #include <zephyr/storage/disk_access.h>
 #include <zephyr/fs/fs.h>
